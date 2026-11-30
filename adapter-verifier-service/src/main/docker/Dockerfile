@@ -1,7 +1,7 @@
 # Runtime image for the verifier service. Build the application first:
 #   ./mvnw -pl adapter-verifier-service -am package -DskipTests
 # glibc base, so vendor PKCS#11 libraries for HSMs and KMSs can be loaded.
-FROM eclipse-temurin:21.0.13_9-jre-noble@sha256:0d57a8e90c2bb844c5a8e1b2b71e11eff06dad7edcfd803cd21ed4ae203b2515
+FROM eclipse-temurin:21.0.13.1_2-jre-noble@sha256:897ec01ae1350622de0d5393a48a4ffffee8fe1609f248f4389578b919eaf9f5
 
 # Optional OS packages, for example "softhsm2 opensc openssl" for the local demo. Empty for production images.
 ARG EXTRA_PACKAGES=""
